@@ -1,0 +1,11 @@
+"hospital name"~country~location
+"mayo clinic"~unitedstates~rochester
+"cleved clinic"~unitedstates~cleveland
+"Toronto general"~canada~toronto
+"the johns Hopkins"~unitedstates~baltmore
+"Karolinska universitessjukhust"~sweden~stockholm
+"Massachusetts genral"~unitedstates~boston
+charite~germany~berlin
+"sheba medical center"~israel~"ramat gan"
+"Singapore general"~singapore~singapore
+"universitatsspital Zurich"~switzerland~zurich
